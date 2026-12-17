@@ -1,0 +1,23 @@
+# Build files
+build/
+cmake-build-*/
+
+# Python virtual environment
+.venv/
+
+# macOS files
+.DS_Store
+
+# Compiled files
+*.o
+*.out
+*.exe
+*.dylib
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp

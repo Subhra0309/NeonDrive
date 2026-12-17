@@ -1,0 +1,222 @@
+src/Environment.cpp:485:    shaderDirectory + "/fullscreen.vert",
+src/Environment.cpp:486:    shaderDirectory + "/skybox.frag"
+src/Environment.cpp:594:            shaderDirectory + "/fullscreen.vert",
+src/Environment.cpp:595:            shaderDirectory + "/ibl_bake.frag"
+src/main.cpp:572:    // Existing regression diagnostics retain scene.frag.
+src/main.cpp:577:        ? "/vehicle_interior_runtime.frag"
+src/main.cpp:578:        : "/scene.frag";
+src/main.cpp:581:        shaderDirectory + "/scene.vert",
+src/main.cpp:828:        PROJECT_ROOT + "/assets/textures/checkerboard.ppm", true
+src/main.cpp:1426:                directory / (name + ".ppm"),
+src/main.cpp:1501:                directory / (name + ".ppm"),
+src/main.cpp:1514:        shadowMap.saveDepthImage(directory / "05_shadow_depth.ppm");
+src/main.cpp:1528:        shadowMap.saveDepthImage(directory / "09_moved_light_depth.ppm");
+src/main.cpp:1536:        shadowMap.saveDepthImage(directory / "13_rotated_car_depth.ppm");
+src/main.cpp:1601:                directory / (name + ".ppm"),
+src/main.cpp:1685:                    modeNames[mode] + ".ppm";
+src/main.cpp:1756:        "car_rear_off.glb", "car_rear_tail.glb", "car_rear_brake.glb",
+src/main.cpp:1757:        "car_rear_v2_off.glb", "car_rear_v2_tail.glb", "car_rear_v2_brake.glb"
+src/main.cpp:1781:            (anyRearBinding || rearAssetName == "car_rear_v2_emissive.glb" ||
+src/main.cpp:1829:            "car_signal_emissive.glb"
+src/main.cpp:2825:                            ".ppm"
+src/main.cpp:2865:                    finalOutput / "cockpit.ppm",
+src/main.cpp:3118:        ? PROJECT_ROOT + "/assets/models/car_final.glb"
+src/main.cpp:3119:        : PROJECT_ROOT + "/assets/models/car_signal_emissive.glb";
+src/main.cpp:3125:        : PROJECT_ROOT + "/assets/skyboxes/studio_small_03.hdr";
+scripts/SignalLightGPUDiagnostics.cpp:37:    ROOT / "docs/signal_gpu_diagnostics";
+scripts/SignalLightGPUDiagnostics.cpp:1307:            "scripts/signal_gpu_diagnostics/probe.vert";
+scripts/SignalLightGPUDiagnostics.cpp:1313:                "shaders/vehicle_signal_runtime.frag"
+scripts/SignalLightGPUDiagnostics.cpp:1321:                "shaders/vehicle_lighting_runtime.frag"
+scripts/SignalLightGPUDiagnostics.cpp:1340:        savePPM(baseline, "01_off.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1365:        savePPM(left, "02_left.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1387:        savePPM(right, "03_right.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1410:        savePPM(hazard, "04_hazard.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1437:        savePPM(reverse, "05_reverse.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1472:        savePPM(all, "06_all.ppm");
+scripts/SignalLightGPUDiagnostics.cpp:1508:                "07_" + label + ".ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1796:            "10_transformed.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1849:                    "11_blink_on.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1872:                    "11_blink_off_reverse_on.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1902:            "12_spill_disabled.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1942:                label + "_original.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:1947:                label + "_updated.ppm"
+scripts/SignalLightGPUDiagnostics.cpp:2127:                ".ppm"
+scripts/integrate_rear_illumination.py:11:    ROOT / "shaders/headlight_runtime.frag"
+scripts/integrate_rear_illumination.py:15:    ROOT / "shaders/vehicle_lighting_runtime.frag"
+scripts/integrate_rear_illumination.py:19:    ROOT / "docs/source_backups"
+scripts/integrate_rear_illumination.py:169:        '        ? "/headlight_runtime.frag"',
+scripts/integrate_rear_illumination.py:171:        '        ? "/vehicle_lighting_runtime.frag"'
+scripts/signal_gpu_diagnostics/CMakeLists.txt:36:    "${NEON_ROOT}/scripts/SignalLightGPUDiagnostics.cpp"
+scripts/expand_brake_lights.py:10:SOURCE = ROOT / "assets/models/car_emissive_dual.glb"
+scripts/expand_brake_lights.py:13:    ROOT / "docs/rear_lamp_identification_phase_6_5_4_1"
+scripts/expand_brake_lights.py:18:    ROOT / "docs/rear_emissive_phase_6_5_4_2"
+scripts/expand_brake_lights.py:22:OUTPUT = ROOT / "docs/rear_emissive_v2"
+scripts/expand_brake_lights.py:27:    "car_rear_off.glb": "car_rear_v2_off.glb",
+scripts/expand_brake_lights.py:28:    "car_rear_tail.glb": "car_rear_v2_tail.glb",
+scripts/expand_brake_lights.py:29:    "car_rear_brake.glb": "car_rear_v2_brake.glb",
+scripts/expand_brake_lights.py:30:    "car_rear_emissive.glb": "car_rear_v2_emissive.glb",
+scripts/run_contact_diagnostics.py:16:MODEL = ROOT / "assets/models/car_final.glb"
+scripts/run_contact_diagnostics.py:17:HDR = ROOT / "assets/skyboxes/studio_small_03.hdr"
+scripts/run_contact_diagnostics.py:19:BASELINE = ROOT / "docs/shadow_diagnostics_phase_6_4_1.zip"
+scripts/run_contact_diagnostics.py:20:BASELINE_PREFIX = "docs/shadow_diagnostics_phase_6_3/"
+scripts/run_contact_diagnostics.py:22:OUTPUT = ROOT / "docs/contact_diagnostics_phase_6_4_2"
+scripts/run_contact_diagnostics.py:402:            source = capture_directory / f"{name}.ppm"
+scripts/run_material_diagnostics.py:14:HDR = ROOT / "assets/skyboxes/studio_small_03.hdr"
+scripts/run_material_diagnostics.py:16:OUTPUT = ROOT / "docs/render_diagnostics_phase_6_1_3"
+scripts/run_material_diagnostics.py:19:    "before": ROOT / "assets/models/car_refined.glb",
+scripts/run_material_diagnostics.py:20:    "final": ROOT / "assets/models/car_final.glb",
+scripts/run_material_diagnostics.py:242:                source = capture_directory / f"{view}_{mode}.ppm"
+scripts/refine_materials.py:9:SOURCE = Path("assets/models/car_steering.glb")
+scripts/refine_materials.py:10:OUTPUT = Path("assets/models/car_refined.glb")
+scripts/refine_materials.py:260:            "Use car_steering.glb with the cockpit steering nodes"
+scripts/RearLightGPUDiagnostics.cpp:50:    ROOT / "docs/rear_gpu_diagnostics";
+scripts/RearLightGPUDiagnostics.cpp:636:            OUTPUT / (name + ".ppm")
+scripts/RearLightGPUDiagnostics.cpp:1481:            (ROOT / "shaders/scene.vert").string(),
+scripts/RearLightGPUDiagnostics.cpp:1484:                "shaders/headlight_runtime.frag"
+scripts/RearLightGPUDiagnostics.cpp:1489:            (ROOT / "shaders/scene.vert").string(),
+scripts/RearLightGPUDiagnostics.cpp:1492:                "shaders/vehicle_lighting_runtime.frag"
+scripts/run_lighting_diagnostics.py:13:MODEL = ROOT / "assets/models/car_final.glb"
+scripts/run_lighting_diagnostics.py:14:HDR = ROOT / "assets/skyboxes/studio_small_03.hdr"
+scripts/run_lighting_diagnostics.py:16:OUTPUT = ROOT / "docs/lighting_diagnostics_phase_6_2"
+scripts/run_lighting_diagnostics.py:237:            source = capture_directory / f"{name}.ppm"
+scripts/inspect_rear_lamps.py:15:    else ROOT / "assets/models/car_emissive_dual.glb"
+scripts/inspect_rear_lamps.py:20:    else ROOT / "docs/rear_lamp_identification_phase_6_5_4_1"
+scripts/integrate_automatic_lighting.py:12:    ROOT / "docs/source_backups"
+scripts/SignalLampBindingDiagnostics.cpp:333:            "assets/models/car_signal_emissive.glb";
+scripts/SignalLampBindingDiagnostics.cpp:690:                    "assets/models/car_rear_v2_emissive.glb"
+scripts/SignalLampBindingDiagnostics.cpp:732:                    "assets/models/car_signal_left.glb"
+scripts/AutomaticLightingDiagnostics.cpp:42:    ROOT / "docs/automatic_lighting_diagnostics";
+scripts/AutomaticLightingDiagnostics.cpp:300:    // verified car_signal_emissive.glb asset.
+scripts/AutomaticLightingDiagnostics.cpp:767:            (ROOT / "shaders/scene.vert").string(),
+scripts/AutomaticLightingDiagnostics.cpp:771:                "shaders/vehicle_signal_runtime.frag"
+scripts/AutomaticLightingDiagnostics.cpp:799:                    "assets/models/car_signal_emissive.glb"
+scripts/AutomaticLightingDiagnostics.cpp:1400:                    "assets/models/car_rear_v2_emissive.glb"
+scripts/AutomaticLightingDiagnostics.cpp:1490:                    "assets/models/car_signal_left.glb"
+scripts/generate_runtime_headlight_shader.py:9:SOURCE = ROOT / "shaders/scene.frag"
+scripts/generate_runtime_headlight_shader.py:10:OUTPUT = ROOT / "shaders/headlight_runtime.frag"
+scripts/generate_runtime_headlight_shader.py:126:            "scene.frag already contains the automotive profile"
+scripts/generate_runtime_headlight_shader.py:180:    print("Original scene.frag: UNCHANGED")
+scripts/generate_headlight_shader.py:8:SOURCE = ROOT / "shaders/scene.frag"
+scripts/generate_headlight_shader.py:9:OUTPUT = ROOT / "shaders/headlight_preview.frag"
+scripts/generate_headlight_shader.py:374:            "Do not modify scene.frag manually."
+scripts/prepare_rear_emissive.py:11:SOURCE = ROOT / "assets/models/car_emissive_dual.glb"
+scripts/prepare_rear_emissive.py:15:    / "docs/rear_lamp_identification_phase_6_5_4_1"
+scripts/prepare_rear_emissive.py:19:DOCS = ROOT / "docs/rear_emissive_phase_6_5_4_2"
+scripts/prepare_rear_emissive.py:27:    "car_rear_emissive.glb": (True, True),
+scripts/prepare_rear_emissive.py:28:    "car_rear_off.glb": (False, False),
+scripts/prepare_rear_emissive.py:29:    "car_rear_tail.glb": (True, False),
+scripts/prepare_rear_emissive.py:30:    "car_rear_brake.glb": (False, True),
+scripts/run_emission_diagnostics.py:12:OUTPUT = ROOT / "docs/emission_diagnostics_phase_6_5_2_4"
+scripts/run_emission_diagnostics.py:517:        ROOT / "assets/models/car_emissive_dual.glb",
+scripts/run_emission_diagnostics.py:518:        ROOT / "assets/models/car_final.glb",
+scripts/run_emission_diagnostics.py:519:        ROOT / "assets/skyboxes/studio_small_03.hdr",
+scripts/run_emission_diagnostics.py:540:            path = raw / f"{name}.ppm"
+scripts/compare_pcf_shadows.py:12:BASELINE_ZIP = ROOT / "docs/shadow_diagnostics_phase_6_3_1.zip"
+scripts/compare_pcf_shadows.py:13:CURRENT = ROOT / "docs/shadow_diagnostics_phase_6_3"
+scripts/compare_pcf_shadows.py:14:REPORT = ROOT / "docs/phase_6_4_1_pcf_report.txt"
+scripts/compare_pcf_shadows.py:16:PREFIX = "docs/shadow_diagnostics_phase_6_3/"
+scripts/HeadlightPreview.cpp:370:        shaders + "/scene.vert",
+scripts/HeadlightPreview.cpp:371:        shaders + "/headlight_preview.frag"
+scripts/HeadlightPreview.cpp:375:        ROOT + "/assets/models/car_emissive_dual.glb"
+scripts/HeadlightPreview.cpp:404:        ROOT + "/assets/skyboxes/studio_small_03.hdr",
+scripts/HeadlightPreview.cpp:417:        ROOT + "/assets/textures/checkerboard.ppm", true
+scripts/calibrate_rear_lighting.py:10:OUT = ROOT / "docs/rear_lighting_calibration"
+scripts/RearLampBindingDiagnostics.cpp:302:          "/assets/models/car_rear_v2_emissive.glb";
+scripts/identify_signal_geometry.py:258:            "assets/models/car_rear_v2_emissive.glb"
+scripts/identify_signal_geometry.py:267:            "docs/signal_geometry_phase_6_5_5_1"
+scripts/HeadlightDiagnostics.cpp:367:        shaders + "/scene.vert",
+scripts/HeadlightDiagnostics.cpp:368:        shaders + "/scene.frag"
+scripts/HeadlightDiagnostics.cpp:372:        shaders + "/scene.vert",
+scripts/HeadlightDiagnostics.cpp:373:        shaders + "/headlight_runtime.frag"
+scripts/HeadlightDiagnostics.cpp:376:    Model car(ROOT + "/assets/models/car_emissive_dual.glb");
+scripts/HeadlightDiagnostics.cpp:397:        ROOT + "/assets/skyboxes/studio_small_03.hdr",
+scripts/HeadlightDiagnostics.cpp:414:        ROOT + "/assets/textures/checkerboard.ppm", true
+scripts/HeadlightDiagnostics.cpp:681:        saveImage(output / (name + ".ppm"), image);
+scripts/HeadlightDiagnostics.cpp:1288:        : fs::path(ROOT) / "docs/headlight_diagnostics_phase_6_5_3_4";
+scripts/calibrate_cockpit_lighting.py:9:SHADER = ROOT / "shaders/vehicle_interior_runtime.frag"
+scripts/calibrate_cockpit_lighting.py:11:GENERATOR = ROOT / "scripts/integrate_interior_lighting.py"
+scripts/calibrate_cockpit_lighting.py:13:BACKUP = ROOT / "docs/source_backups/cockpit_calibration"
+scripts/prepare_signal_emissive.py:17:SOURCE = ROOT / "assets/models/car_rear_v2_emissive.glb"
+scripts/prepare_signal_emissive.py:20:    ROOT / "docs/signal_geometry_phase_6_5_5_1"
+scripts/prepare_signal_emissive.py:26:DOCS = ROOT / "docs/signal_emissive_phase_6_5_5_2"
+scripts/prepare_signal_emissive.py:980:        path = OUTPUT / f"car_signal_{state}.glb"
+scripts/prepare_signal_emissive.py:1077:        path = OUTPUT / f"car_signal_{state}.glb"
+scripts/compare_shadow_bias.py:8:BASELINE_ZIP = ROOT / "docs/shadow_diagnostics_phase_6_3.zip"
+scripts/compare_shadow_bias.py:9:CURRENT = ROOT / "docs/shadow_diagnostics_phase_6_3"
+scripts/compare_shadow_bias.py:10:REPORT = ROOT / "docs/phase_6_3_1_bias_report.txt"
+scripts/compare_shadow_bias.py:12:BASELINE_PREFIX = "docs/shadow_diagnostics_phase_6_3/"
+scripts/integrate_exterior_lighting.py:12:    ROOT / "docs/source_backups"
+scripts/integrate_rear_runtime.py:10:    ROOT / "docs/source_backups"
+scripts/integrate_rear_runtime.py:96:        "car_rear_off.glb", "car_rear_tail.glb", "car_rear_brake.glb",
+scripts/integrate_rear_runtime.py:97:        "car_rear_v2_off.glb", "car_rear_v2_tail.glb", "car_rear_v2_brake.glb"
+scripts/integrate_rear_runtime.py:121:            (anyRearBinding || rearAssetName == "car_rear_v2_emissive.glb" ||
+scripts/integrate_rear_runtime.py:248:        'PROJECT_ROOT + "/assets/models/car_emissive_dual.glb";',
+scripts/integrate_rear_runtime.py:249:        'PROJECT_ROOT + "/assets/models/car_rear_v2_emissive.glb";'
+scripts/finalize_materials.py:8:SOURCE = ROOT / "assets/models/car_steering.glb"
+scripts/finalize_materials.py:9:OUTPUT = ROOT / "assets/models/car_final.glb"
+scripts/automatic_lighting_diagnostics/CMakeLists.txt:48:    "${NEON_ROOT}/scripts/AutomaticLightingDiagnostics.cpp"
+scripts/integrate_interior_lighting.py:17:    ROOT / "docs/source_backups/interior_6_6"
+scripts/integrate_interior_lighting.py:315:        '? "/vehicle_signal_runtime.frag"',
+scripts/integrate_interior_lighting.py:317:        '? "/vehicle_interior_runtime.frag"'
+scripts/integrate_interior_lighting.py:626:        ROOT / "shaders/vehicle_signal_runtime.frag"
+scripts/integrate_interior_lighting.py:630:        ROOT / "shaders/vehicle_interior_runtime.frag"
+scripts/integrate_final_lighting_validation.py:12:    ROOT / "docs/source_backups"
+scripts/integrate_final_lighting_validation.py:459:                            ".ppm"
+scripts/integrate_final_lighting_validation.py:499:                    finalOutput / "cockpit.ppm",
+scripts/rear_gpu_diagnostics/CMakeLists.txt:42:    "${NEON_ROOT}/scripts/RearLightGPUDiagnostics.cpp"
+scripts/EmissionDiagnostics.cpp:182:        shaders + "/scene.vert",
+scripts/EmissionDiagnostics.cpp:183:        shaders + "/scene.frag"
+scripts/EmissionDiagnostics.cpp:187:        ROOT + "/assets/models/car_emissive_dual.glb"
+scripts/EmissionDiagnostics.cpp:211:        ROOT + "/assets/skyboxes/studio_small_03.hdr",
+scripts/EmissionDiagnostics.cpp:224:        ROOT + "/assets/textures/checkerboard.ppm",
+scripts/EmissionDiagnostics.cpp:470:        framebuffer.save(output / (name + ".ppm"));
+scripts/EmissionDiagnostics.cpp:513:    Model original(ROOT + "/assets/models/car_final.glb");
+scripts/EmissionDiagnostics.cpp:531:        : fs::path(ROOT) / "docs/emission_raw";
+scripts/signal_binding_diagnostics/CMakeLists.txt:46:    "${NEON_ROOT}/scripts/SignalLampBindingDiagnostics.cpp"
+scripts/inspect_vehicle_lights.py:15:    else ROOT / "assets/models/car_final.glb"
+scripts/inspect_vehicle_lights.py:20:    else ROOT / "docs/vehicle_light_identification_phase_6_5_1"
+scripts/run_final_lighting_validation.py:15:    ROOT / "docs/lighting_validation_phase_6_7"
+scripts/run_final_lighting_validation.py:246:        "Fragment shader: /vehicle_interior_runtime.frag",
+scripts/run_final_lighting_validation.py:404:            folder / f"stage_{i}.ppm"
+scripts/run_final_lighting_validation.py:523:        ppm(folder / "cockpit.ppm")
+scripts/run_final_lighting_validation.py:638:        output / "cabin_off/cockpit.ppm",
+scripts/run_final_lighting_validation.py:640:        output / "combined_on/cockpit.ppm"
+scripts/run_final_lighting_validation.py:740:                "Fragment shader: /scene.frag",
+scripts/run_final_lighting_validation.py:747:            path.glob("*.ppm")
+scripts/run_final_lighting_validation.py:791:            path / (a + ".ppm"),
+scripts/run_final_lighting_validation.py:793:            path / (b + ".ppm")
+scripts/run_final_lighting_validation.py:819:            path / (a + ".ppm"),
+scripts/run_final_lighting_validation.py:821:            path / (b + ".ppm")
+scripts/run_final_lighting_validation.py:846:            path / "02_direct_without.ppm",
+scripts/run_final_lighting_validation.py:848:            path / "03_direct_with.ppm"
+scripts/run_final_lighting_validation.py:870:            path / "01_no_direct_light.ppm",
+scripts/run_final_lighting_validation.py:872:            path / "03_point_only.ppm"
+scripts/run_final_lighting_validation.py:883:            path / "01_no_direct_light.ppm",
+scripts/run_final_lighting_validation.py:885:            path / "04_spot_only.ppm"
+scripts/integrate_signal_runtime.py:12:    ROOT / "shaders/vehicle_lighting_runtime.frag"
+scripts/integrate_signal_runtime.py:16:    ROOT / "shaders/vehicle_signal_runtime.frag"
+scripts/integrate_signal_runtime.py:20:    ROOT / "docs/source_backups"
+scripts/integrate_signal_runtime.py:460:            "car_signal_emissive.glb"
+scripts/integrate_signal_runtime.py:664:        '"/vehicle_lighting_runtime.frag"',
+scripts/integrate_signal_runtime.py:666:        '"/vehicle_signal_runtime.frag"'
+scripts/integrate_signal_runtime.py:673:        text.count('"/assets/models/car_rear_v2_emissive.glb"') == 1,
+scripts/integrate_signal_runtime.py:682:        '"/assets/models/car_rear_v2_emissive.glb"',
+scripts/integrate_signal_runtime.py:684:        '"/assets/models/car_signal_emissive.glb"'
+scripts/integrate_signal_runtime.py:806:        "assets/models/car_signal_emissive.glb"
+scripts/integrate_signal_runtime.py:969:    print("Default asset: car_signal_emissive.glb")
+scripts/integrate_signal_bindings.py:12:    ROOT / "docs/source_backups"
+scripts/run_shadow_diagnostics.py:14:MODEL = ROOT / "assets/models/car_final.glb"
+scripts/run_shadow_diagnostics.py:15:HDR = ROOT / "assets/skyboxes/studio_small_03.hdr"
+scripts/run_shadow_diagnostics.py:17:OUTPUT = ROOT / "docs/shadow_diagnostics_phase_6_3"
+scripts/run_shadow_diagnostics.py:382:            source = capture_directory / f"{name}.ppm"
+scripts/prepare_emissive_lamps.py:13:SOURCE = ROOT / "assets/models/car_final.glb"
+scripts/prepare_emissive_lamps.py:14:REPORT = ROOT / "docs/vehicle_light_identification_phase_6_5_1/light_geometry_report.json"
+scripts/prepare_emissive_lamps.py:15:OUTPUT = ROOT / "assets/models/car_emissive_dual.glb"
+scripts/prepare_emissive_lamps.py:16:DOCS = ROOT / "docs/emissive_dual_projectors"
+scripts/separate_steering.py:13:SOURCE = Path("assets/models/car.glb")
+scripts/separate_steering.py:15:OUTPUT = Path("assets/models/car_steering.glb")
+scripts/separate_steering.py:110:            "car.glb."
+CMakeLists.txt:69:    scripts/EmissionDiagnostics.cpp
+CMakeLists.txt:77:    scripts/HeadlightPreview.cpp
+CMakeLists.txt:85:    scripts/HeadlightDiagnostics.cpp
+CMakeLists.txt:93:    scripts/RearLampBindingDiagnostics.cpp
