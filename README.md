@@ -696,24 +696,7 @@ Potential future developments include:
 These enhancements are outside the current
 completed project scope.
 
-## 19. Source Code Consolidation
-
-The final implementation contains:
-
-| Category | Before | After |
-|---|---:|---:|
-| Header files | 73 | 19 |
-| Shader files | 10 | 4 |
-| Implementation files | 8 | 8 |
-| Total | 91 | 31 |
-
-The consolidation reduces the number of core source
-files while retaining the implemented functionality.
-
-Third-party libraries, assets, documentation and
-generated build files are excluded from this count.
-
-## 20. Dependencies
+## 19. Dependencies
 
 Refer to dependencies.txt for the retained project
 dependency inventory.
@@ -725,7 +708,7 @@ The historical dependency inventory may also contain
 development-time tools that are no longer required
 for the simulator runtime.
 
-## 21. Asset Credits
+## 20. Asset Credits
 
 The simulator uses external vehicle, passenger,
 environment and sky assets.
@@ -739,7 +722,7 @@ for asset attribution and licensing information.
 External assets remain subject to their respective
 licenses and ownership terms.
 
-## 22. Project Status
+## 21. Project Status
 
 Core implementation: Completed
 
